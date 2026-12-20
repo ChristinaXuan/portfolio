@@ -310,7 +310,7 @@ html{scrollbar-gutter:stable}
 .mb-gallery img.wide{aspect-ratio:16/9;object-fit:cover}
 .mb-gallery img.shot.wide{aspect-ratio:4/3}
 .mb-sub{grid-column:1/-1;font-family:var(--ff-body);font-size:15px;font-weight:500;color:var(--ink);margin:10px 0 -4px}
-.lightbox{position:fixed;inset:0;margin:auto;width:100vw;height:100vh;max-width:none;max-height:none;border:0;padding:0;background:transparent;display:none;align-items:center;justify-content:center;cursor:zoom-out;overflow:hidden;user-select:none;-webkit-user-select:none}
+.lightbox{position:fixed;inset:0;margin:auto;width:100vw;height:100vh;max-width:none;max-height:none;border:0;padding:0;background:rgba(40,30,30,.88);display:none;align-items:center;justify-content:center;cursor:zoom-out;overflow:hidden;user-select:none;-webkit-user-select:none}
 .lightbox[open]{display:flex}
 .lightbox.opening::backdrop{animation:veilIn .32s ease-out both}
 .lightbox.closing{pointer-events:none}
@@ -407,6 +407,37 @@ html{scrollbar-gutter:stable}
   .nav-toggle{display:flex}
   .nav.open{display:flex;position:fixed;left:0;right:0;top:80px;height:auto;flex-direction:column;align-items:stretch;gap:0;padding:0;background:var(--bg);border-bottom:1px solid var(--line)}
   .nav.open a{flex:none;height:54px;justify-content:flex-start;padding:0 28px;margin:0}
+  .header-row{gap:14px}
+  .nav-cta{white-space:nowrap;font-size:14px;padding:9px 18px;gap:4px;flex:none}
+  .nav-cta::after{display:none}
+  .nav-toggle{margin-right:-8px}
+}
+/* ===== Phone ===== */
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .brand{font-size:21px}
+  .brand em{display:none}
+  .hero{padding:44px 0}
+  .hero-copy h1{font-size:38px}
+  .hero-copy p{font-size:15px}
+  .belief-card{padding:34px 22px;border-radius:24px}
+  .belief-card h2{font-size:23px}
+  .about-side{gap:14px}
+  .avatar{width:140px;height:168px}
+  .about-pills{gap:10px}
+  .about-pills .pill{padding:9px 16px;font-size:13px}
+  .cards-6{gap:16px;max-width:none}
+  .scard{padding:20px 18px 20px 74px}
+  .scard p{font-size:13px}
+  .ic{width:40px;height:40px;left:16px}
+  .field{gap:14px;margin-top:28px}
+  .orb.lg{width:110px;font-size:15px}
+  .orb.sm{width:80px;font-size:12px}
+  .pill-peek{max-width:calc(100vw - 40px)}
+  .pill-peek img{max-height:220px;max-width:calc(100vw - 56px)}
+  .contact{padding:64px 0 48px}
+  .contact h2{font-size:30px}
+  .copy-toast{width:max-content;max-width:calc(100vw - 40px);white-space:normal;text-align:center}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
